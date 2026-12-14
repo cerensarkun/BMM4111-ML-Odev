@@ -18,7 +18,8 @@ Ames Housing veri kümesi üzerinde **tek veri, üç problem**: sınıflandırma
 1. `ML_Donem_Odevi.ipynb` dosyasını Google Colab'da aç (veya yerelde `pip install -r requirements.txt`).
 2. *Çalışma zamanı → Tümünü çalıştır*. Süre ≈ 2-3 dakika.
 3. Seed sabit (`SEED = 42`); aynı kütüphane sürümlerinde sonuçlar birebir aynıdır.
-
+4. Rapordaki sonuçlar Google Colab'da şu sürümlerle üretilmiştir: scikit-learn 1.6.1, pandas 2.2.3, numpy 2.4.6
+   
 ## Deney tasarımı (özet)
 - Önce tek bir stratified train/test bölmesi (%80/%20); iki gözetimli görev aynı satırları kullanır.
 - Imputer, scaler, one-hot ve karar eşiği yalnız eğitimden öğrenilir (`Pipeline` + `GridSearchCV`).
